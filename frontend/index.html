@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/frontend/css/style.css" />
+    <title>Gestión de Estudiantes</title>
+  </head>
+  <body>
+    <header>
+      <h1>Harold Alexis Rivera Meneses</h1>
+      <div class="contenedor-nav">
+        <nav>
+          <ol>
+            <li><a href="/frontend/index.html">Inicio</a></li>
+            <li><a href="/frontend/about.html">Sobre mí</a></li>
+            <li><a href="/frontend/api.html">API</a></li>
+          </ol>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <!-- Tabla -->
+      <section id="tabla">
+        <h2>Lista de Estudiantes</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nombre</th>
+              <th>Nota</th>
+              <th>Status</th>
+              <th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="tabla-estudiantes">
+            <!-- Se llena con JS -->
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Formulario -->
+      <section id="formulario">
+        <h2>Agregar Estudiante</h2>
+        <form id="form-estudiante">
+          <input type="text" id="nombre" placeholder="Nombre" required />
+          <input
+            type="number"
+            id="nota"
+            placeholder="Nota (0-5)"
+            step="0.1"
+            required
+          />
+          <button type="submit">Agregar</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="/frontend/js/app.js"></script>
+  </body>
+</html>
